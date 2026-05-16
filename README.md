@@ -34,19 +34,20 @@ A modificacao altera completamente o resultado. Sem a restricao de que "Pam nao 
 **Hipotese alvo:**
 1. `predecessor(A, B) :- parent(A, B).`
 2. `predecessor(C, D) :- parent(C, E), predecessor(E, D).`
-**Passos de refinamento na Clausula 1 (Caso base):**
 
+
+**Passos de refinamento na Clausula 1 (Caso base):**
 1. Adicao do literal `parent(V1,V2).` Variaveis: `[X1,Y1,V1,V2].`
 2. Unificacao de `X1 = V1.` Variaveis: `[X1,Y1,V2].`
 3. Unificacao de `Y1 = V2.` Variaveis: `[X1,Y1].`
 Total: 3 passos.
 
 **Passos de refinamento na Clausula 2 (Caso recursivo):**
-4. Adicao do literal `parent(V3,V4).` Variaveis: `[X2,Y2,V3,V4].`
-5. Unificacao de `X2 = V3.` Variaveis: `[X2,Y2,V4].`
-6. Adicao do literal `predecessor(V5,V6).` Variaveis: `[X2,Y2,V4,V5,V6].`
-7. Unificacao de `V4 = V5` (conectando a variavel E). Variaveis: `[X2,Y2,V4,V6].`
-8. Unificacao de `Y2 = V6` (conectando o destino D). Variaveis: `[X2,Y2,V4].`
+1. Adicao do literal `parent(V3,V4).` Variaveis: `[X2,Y2,V3,V4].`
+2. Unificacao de `X2 = V3.` Variaveis: `[X2,Y2,V4].`
+3. Adicao do literal `predecessor(V5,V6).` Variaveis: `[X2,Y2,V4,V5,V6].`
+4. Unificacao de `V4 = V5` (conectando a variavel E). Variaveis: `[X2,Y2,V4,V6].`
+5. Unificacao de `Y2 = V6` (conectando o destino D). Variaveis: `[X2,Y2,V4].`
 Total: 5 passos.
 
 **Conclusao:**
