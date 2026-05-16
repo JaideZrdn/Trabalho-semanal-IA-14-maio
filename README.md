@@ -5,12 +5,10 @@
 #### Como executar
 
 1. Certifique-se de ter o SWI-Prolog instalado.
-2. Salve os arquivos mini_hyper.pl (fornecido na base de codigo) e ex21_1_modified.pl no mesmo diretorio.
-3. Abra o terminal na pasta dos arquivos e inicie o interpretador:
-```pl
-swipl -s ex21_1_modified.pl
-```
-4. Execute o comando de inducao:
+2. Salve os arquivos mini_hyper.pl (fornecido na base de codigo) e ex21_1_modified.pl na mesma pasta.
+3. Abra o aplicativo do SWI-Prolog.
+4. Carregue o arquivo de codigo. Para fazer isso, clique no menu superior em File > Consult... e selecione o arquivo ex21_1_modified.pl que voce salvou.
+5. Agora, na tela do SWI-Prolog, digite o comando abaixo e aperte Enter:
 ```pl
 ?- induce(H).
 ```
